@@ -1,5 +1,3 @@
-# Setup guide
-
 This documentation will walk you through setting up a portfolio website with CodersCard project.
 
 ## Prerequisites
